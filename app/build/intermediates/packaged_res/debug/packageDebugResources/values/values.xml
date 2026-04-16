@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYD
+            VQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5j
+            aXNjbzETMBEGA1UEChMKR29vZ2xlIEluYzEVMBMGA1UECxMMVGVjaE9wZXJhdGlv
+            bnMxHDAaBgNVBAMTE0dvb2dsZSBDb250ZW50IFNpZ25lcjAeFw0xNTExMDIyMjAw
+            MjlaFw0yNTEwMzAyMjAwMjlaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2Fs
+            aWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZyYW5jaXNjbzETMBEGA1UEChMKR29vZ2xl
+            IEluYzEVMBMGA1UECxMMVGVjaE9wZXJhdGlvbnMxHDAaBgNVBAMTE0dvb2dsZSBD
+            b250ZW50IFNpZ25lcjCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBADdp
+            hNJnNFWpFdtBq+VBPUg3ywOx2WJbevPdyQkDaYF38ioWuBXCnJFGlc6VMFZ+c
+            6RL0cTEamGJg8yB6FNSxWlMgYdWZy64NwSVcwkYsJdETfOBe8c/t8RLRjYVqiXqb
+            MYYQ7KjiFwvfezBdBMLSY6oi61wLq0WiJbApSDv1cnNWp/3RoJXfBMoEXCeDGrc7
+            BoM45x3dKLQJbM6SzRME1Y7RtaQnOZkSiMiNynr6cSNfibKF7inagS6x6bOFfVnot
+            9EnRKK8JfGMLnfkjkXFKFATDQoSFZ2tzfKS8BYBV2MH6YWYkqhajFNtCf8QRPQID
+            AQABo4HGMIHD0gwGA1UdEQQTMBGCDyouZ29vZ2xlLmNvbTCBsAYDVR0fBIGoMIGl
+            MCGgH6AdhhtodHRwOi8vY3JsLmdvb2dsZS5jb20vZ3RzMUQzLmNybDBwoG6gbIZq
+            aHR0cDovL2NybC5wa2kuZ29vZy9ndHMxRDMvWkZCejFHMF9oR2hxVW1Hc05sQVlW
+            aVAyV0JlbVdyaU5oZm1kYWhNNVZYM3hwMG0wbHk5M1pJWmU3R1dHV0hJbkFIVkw5
+            Z0VnXzR5MUpTQ1pfdXItOHQuY3JsMB0GA1UdDgQWBBTy7z22OCenTPBSAy/6dlEE
+            BocxKjANBgkqhkiG9w0BAQQFAAOCAQEAGoK2Xhc/EqRCTHMPWDCBxzRWhe01IXBT
+            +TNWJFJmFcnj5+9aB0F6UiKVvIH0CnCmkj1wfyBo3kKHG1p3u0e8+87EPKE3T6b
+            g75WBCDl10KzqnrHuJxHIoTrGLNGCm5LJH6aGUIDdAmEFZ8sU3xLF9fBp3fqzYx7
+            yb+/6V+Xf6lJfnnGN6PQGqZHlWXHCvDCFYV05AYi2M5hLa1Z5hcS6MiMxMSTMhGP
+            J1vqnGKXaGTJzpz6eHkSIl6e5WJAEyNGFgERjvhvqN0IEomCaEpfbdwDkByoH8qC
+            5XJVJ1uf+YDqRGDmr5C/iXdZYOyXGQmf7uJ1XFPBV0HfLlFWIy3Yw==
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNV
+            BAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBW
+            aWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4G
+            A1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQx
+            CzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3Vu
+            dGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9p
+            ZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgC
+            ggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJsWd/
+            2ZHziZLAz2KFk51m2CHlTbZ3C7eAolXC2qhxIFMN8dfB3FLPOmH1TKIXfBFwGM/f
+            5wZ10f9zEyLB9UMGiSr2lHdVK2Kv6XBd0d5VPV0wJFRLiWVpZzKRb02UfRe4KpS
+            /t7UZNRNLrKZ48qiVSHiJPrQ4qfXSWelflm5pMnN++eTNTBMzfprPlaFMHB0Ol6p
+            2sE67nBqsNvN5bEZXTXFpq28Z6xkFYqQ08LFE4OeSuvObsS7nK1PqGrpQGpixDhS
+            LJdIBW4IDRQS0pN/fxUTUXEzUQECAQOjgdIwgc8wHQYDVR0OBBYEFMd9jMIhF1Uq
+            LQi5d6PNxSy8VNrWMIGfBgNVHSMEgZcwgZSAFMd9jMIhF1UqLQi5d6PNxSy8VNrW
+            oXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UE
+            BxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsT
+            B0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTAD
+            AQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt0lLO74UwLDYKqs6Tm8/yzKkEu116FmH4
+            rkaymUIE0P9KaNnn/L9h74/QH96AHlC/MFtJmCiGdnZTe6dMwSHAqhJUiF2GNmN8
+            uFLTjCNMoM0OHCE+B9j7D4MfI3izOWaAgSwb5DQi0mFgfUfvT2LfWvZqalg1LBdI
+            3dGRpHNPSCkHDqhd6RTQHFM1y6PrlJbVNUCK/x5OBvheOlvXhILpbp1GatBm0Bq0
+            k5n8TTFB1A/E8JK5QUAiHXPauXuN0bIdH3EAXPahJX53j+HiV54DCSY0LXsHWuUq
+            KXCBF8YnIkGNO5CY6/jKCJLkxANMEJNKMwWm9sPMxUpFQ6Yp
+        </item>
+    </string-array>
+    <string name="app_name">Themy</string>
+    <string name="dynamic_color_active_hint">Dynamic color is ON — palette selection is disabled</string>
+    <string name="dynamic_color_label">Dynamic Color (Material You)</string>
+    <string name="dynamic_color_supported">Supported on this device</string>
+    <string name="dynamic_color_unsupported">Requires Android 12+</string>
+    <string name="nav_bad_vs_good">Bad vs Good</string>
+    <string name="nav_components">Components</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_typography">Typography</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_system">System</string>
+    <style name="Theme.Themy" parent="android:Theme.Material.Light.NoActionBar">
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

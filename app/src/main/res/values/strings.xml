@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Themy</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_components">Components</string>
+    <string name="nav_typography">Typography</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_bad_vs_good">Bad vs Good</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_system">System</string>
+    <string name="dynamic_color_label">Dynamic Color (Material You)</string>
+    <string name="dynamic_color_supported">Supported on this device</string>
+    <string name="dynamic_color_unsupported">Requires Android 12+</string>
+    <string name="dynamic_color_active_hint">Dynamic color is ON — palette selection is disabled</string>
+</resources>

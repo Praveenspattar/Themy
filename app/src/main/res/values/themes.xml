@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base app theme. Jetpack Compose overrides visuals at runtime via MaterialTheme.
+        This style only handles the window-level system chrome (status bar, nav bar).
+        We set NoActionBar and transparent bars so Compose can edge-to-edge draw freely.
+    -->
+    <style name="Theme.Themy" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Transparent bars — Compose controls these via WindowCompat -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
